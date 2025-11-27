@@ -1,0 +1,170 @@
+body {
+	font-family: Montserrat, sans-serif;
+	color: #000000;
+}
+
+h1, h2 {
+	font-family:DM Serif Display, sans-serif;
+	color: #FACF43;
+	text-align: center;
+}
+
+a {
+	font-family: Montserrat, sans-serif;
+	color: white;
+}
+/*Navegação*/
+
+nav > a {
+	text-decoration: none;
+	color: #C71A1A;
+	font-weight: 800;
+	font-size: 32px;
+	font-family:DM Serif Display, sans-serif;
+}
+
+nav ul {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	list-style: none;
+	padding: 0;
+	width: 100%;
+}
+
+nav ul li {
+	text-align: center;
+	width: 100%;
+}
+
+nav ul li a {
+	display: inline-block;
+	padding: 6px 0;
+	width: 100%;
+	text-decoration: none;
+	color: #FFFFFF;
+}
+
+/*Cabeçalho*/
+
+header {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	background-image: url("../img/jorn2.jpg");
+	background-size: cover;
+	background-repeat: no-repeat;
+	background-position: center;
+	color: #FFFFFF;
+	text-align: center;
+	padding: 20px;
+}
+
+#quemescreveu {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	background-image: url("../img/nels2.jpg");
+	background-size: cover;
+	background-repeat: no-repeat;
+	background-position: center;
+	color: #FFFFFF;
+	text-align: center;
+	padding: 20px;
+}
+
+#quemfezosite{
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	text-align: center;
+	padding: 10px 10px 20px 20px;
+	background-color: #5C5C5B;
+	color: #FFFFFF;
+}
+
+#contexto h1{
+	font-family:DM Serif Display, sans-serif;
+	color: #C71A1A;
+}
+
+#contexto{
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	background-color: #5C5C5B;
+	background-size: cover;
+	text-align: center;
+	text-decoration: none;
+	color: #FFFFFF;
+}
+
+#trecho {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	background-image: url("../img/pape.jpg");
+	background-size: cover;
+	background-repeat: no-repeat;
+	background-position: center;
+	text-align: center;
+	text-decoration: none;
+	color: #473D2A;
+	font-family: Playwrite AU TAS;
+}
+
+#tenteadvivinhar {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	text-align: center;
+	padding: 10px 10px 20px 20px;
+	background-color: #5C5C5B;
+	background-size: cover;
+	background-repeat: no-repeat;
+	background-position: center;
+	color: #FFFFFF;
+}
+
+#trecho h2{
+	font-family:DM Serif Display, sans-serif;
+	color: #473D2A;
+}
+
+#resposta {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	text-align: center;
+	padding: 10px 10px 20px 20px;
+	background-color: #C71A1A;
+	background-size: cover;
+	background-repeat: no-repeat;
+	background-position: center;
+	color: #000000;
+}
+
+#resposta h2{
+	font-family:DM Serif Display, sans-serif;
+	color: #000000;
+}
+
+#curiosidades {
+		padding: 10px 10px 20px 20px;
+	background-color: #5C5C5B;
+	background-size: cover;
+	background-repeat: no-repeat;
+	background-position: center;
+	text-align: center;
+	color: #FFFFFF;
+}
+
+footer{
+	padding: 10px 10px 20px 20px;
+	background-color: #5C5C5B;
+	background-size: cover;
+	background-repeat: no-repeat;
+	background-position: center;
+	text-align: center;
+	color: #FACF43
+}
